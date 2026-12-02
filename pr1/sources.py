@@ -102,3 +102,35 @@ SOURCES = [
         ("Компанії почали наймати менш досвідчених IT-спеціалістів", "https://news.finance.ua/ua/kompanii-pochaly-naymaty-mensh-dosvidchenyh-it-specialistiv-infohrafika", "Q4"),
     ]],
 ]
+
+# Бібліографічний опис включених джерел (порядок = номери посилань [n] у звіті).
+CITATIONS = {
+    "https://github.com/devua/csv/tree/master/salaries":
+        "DOU.ua. Зарплатні опитування DOU.ua 2015–2026 рр.: сирі дані анкет. GitHub. URL: "
+        "https://github.com/devua/csv/tree/master/salaries",
+    "https://dou.ua/lenta/articles/salary-report-devs-summer-2026/":
+        "Редакція DOU. Зарплати українських розробників — літо 2026. DOU.ua. 13.07.2026. URL: "
+        "https://dou.ua/lenta/articles/salary-report-devs-summer-2026/",
+    "https://www.bls.gov/oes/2023/may/oes151252.htm":
+        "U.S. Bureau of Labor Statistics. Occupational Employment and Wage Statistics: 15-1252 "
+        "Software Developers, May 2023 (а також випуски May 2016–2022). URL: "
+        "https://www.bls.gov/oes/2023/may/oes151252.htm",
+    "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm":
+        "U.S. Bureau of Labor Statistics. Occupational Outlook Handbook: Software Developers, Quality "
+        "Assurance Analysts, and Testers. URL: "
+        "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+    "https://data.bls.gov/timeseries/CUUR0000SA0":
+        "U.S. Bureau of Labor Statistics. Consumer Price Index for All Urban Consumers (CPI-U), "
+        "series CUUR0000SA0. URL: https://data.bls.gov/timeseries/CUUR0000SA0",
+    "https://dou.ua/lenta/articles/salary-report-qa-summer-2025/":
+        "Редакція DOU. QA почали заробляти більше. Зарплати тестувальників — літо 2025. DOU.ua. "
+        "URL: https://dou.ua/lenta/articles/salary-report-qa-summer-2025/",
+    "https://dou.ua/lenta/articles/portrait-2024/":
+        "Редакція DOU. Портрет айтівця 2024. Як змінилося українське IT за 10 років. DOU.ua. URL: "
+        "https://dou.ua/lenta/articles/portrait-2024/",
+    "https://happymonday.ua/it-research-ukraine-2025":
+        "IT Research Ukraine 2025: дослідження ІТ-індустрії України. HappyMonday. URL: "
+        "https://happymonday.ua/it-research-ukraine-2025",
+    "https://survey.stackoverflow.co/2025/work":
+        "Stack Overflow. 2025 Developer Survey: Work. URL: https://survey.stackoverflow.co/2025/work",
+}
