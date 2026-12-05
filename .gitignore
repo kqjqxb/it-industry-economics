@@ -1,3 +1,5 @@
 .venv/
 .DS_Store
 pr1/results/dou_normalized.csv
+pr2/lang_levels/csharp/obj/
+pr2/lang_levels/csharp/bin/
